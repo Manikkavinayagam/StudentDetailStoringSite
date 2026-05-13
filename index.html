@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>store student Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="heading">Store Student Details</h1>
+    <div id="container">
+        <div id="detail-container">
+            <h2>Student Details</h2>
+            <p>Name: Manikkavinayagam M</p>
+            <p>ID: 24CD027</p>
+            <p>Department: Computer Science and Design Engineering</p>
+            <button onclick="deleteStudent(event)">Delete Student</button>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
+    <div id="popup">
+        <button id="close-btn" onclick="closePopup()">X</button>
+        <h2>Add Student Name</h2>
+        <input type="text" id="student-name" placeholder="Enter student name"><br>
+        <input type="text" id="student-id" placeholder="Enter student ID"><br>
+        <input type="text" id="student-department" placeholder="Enter student department"><br>
+        <button onclick="saveStudent(event)">Save</button>
+    </div>
+    <button id="add-btn" onclick="addStudent()">+</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
